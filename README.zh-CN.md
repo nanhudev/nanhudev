@@ -18,9 +18,13 @@
 
 ## [StanceIK](https://github.com/nanhudev/stanceik)
 
-[![StanceIK 交互演示](./assets/stance.webp)](https://nanhudev.github.io/stanceik/)
+[![StanceIK 预览图，左侧为带动画的风格化机器人，右侧嵌入 O3DE 实机片段，底部为足部接触时间线](./assets/stance.webp)](https://nanhudev.github.io/stanceik/?lang=zh)
 
-StanceIK 是一款 MIT 开源的接触感知三维动作求解器，可将 33 点姿态轨迹或固定机位视频转化为带落地约束的 GLB 与 BVH 动画。欢迎打开[在线预览](https://nanhudev.github.io/stanceik/)查看原创程序驱动运动员的同步演示，或前往[开源仓库](https://github.com/nanhudev/stanceik)体验本地命令行与 Studio。
+StanceIK 是一套开源解析式动作提取工具，支持从游戏实机录像、单机位视频或同步双机画面中重建角色三维动作，并可选配 MediaPipe 作为前置关键点提取模块。它可导出适用于 Godot 等引擎流程的驱动骨骼 GLB 与稀疏旋转关键帧，同时提供逐帧的脚部接地、滑步与时序检视能力。
+
+[在线画廊](https://nanhudev.github.io/stanceik/?lang=zh) · [v0.2.0 发布包](https://github.com/nanhudev/stanceik/releases/tag/v0.2.0)
+
+[Benjamin Jillich / Open 3D Engine](https://docs.o3de.org/blog/posts/blog-motionmatching/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [StanceIK](https://github.com/nanhudev/stanceik/blob/main/docs/gameplay.zh-CN.md)
 
 ## 已发布的桌面工具
 

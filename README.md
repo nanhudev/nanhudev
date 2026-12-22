@@ -18,9 +18,13 @@ The public static viewer showcases real museum items with an interactive 3D wipe
 
 ## [StanceIK](https://github.com/nanhudev/stanceik)
 
-[![StanceIK interactive demo](./assets/stance.webp)](https://nanhudev.github.io/stanceik/)
+[![StanceIK preview showing an animated stylized robot on the left, inset O3DE footage on the right, and a foot-contacts timeline along the bottom](./assets/stance.webp)](https://nanhudev.github.io/stanceik/)
 
-StanceIK is an MIT-licensed contact-aware 3D motion solver that turns 33-point pose tracks or stationary-camera videos into foot-planted GLB and BVH animations. Explore the [interactive viewer](https://nanhudev.github.io/stanceik/) with our programmatically animated athlete or browse the [source repository](https://github.com/nanhudev/stanceik) to run the local CLI and studio.
+StanceIK is an analytical toolkit for extracting 3D character motion from gameplay captures, single-camera footage, or synced camera pairs with an optional MediaPipe front-end. It exports driver GLBs and sparse rotation keys for engine workflows like Godot while letting animators inspect foot contact, ground slip, and timing frame by frame.
+
+[Interactive Gallery](https://nanhudev.github.io/stanceik/) · [v0.2.0 Release](https://github.com/nanhudev/stanceik/releases/tag/v0.2.0)
+
+[Benjamin Jillich / Open 3D Engine](https://docs.o3de.org/blog/posts/blog-motionmatching/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [StanceIK](https://github.com/nanhudev/stanceik/blob/main/docs/gameplay.md)
 
 ## Shipped desktop tools
 
