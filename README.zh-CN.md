@@ -16,6 +16,12 @@
 
 静态展示页公开收录了真实博物馆藏品，支持交互式 3D 擦除对比与背面检查。处理自己的图片或 GLB 模型时，请在本地运行。
 
+## [StanceIK](https://github.com/nanhudev/stanceik)
+
+[![StanceIK 交互演示](./assets/stance.webp)](https://nanhudev.github.io/stanceik/)
+
+StanceIK 是一款 MIT 开源的接触感知三维动作求解器，可将 33 点姿态轨迹或固定机位视频转化为带落地约束的 GLB 与 BVH 动画。欢迎打开[在线预览](https://nanhudev.github.io/stanceik/)查看原创程序驱动运动员的同步演示，或前往[开源仓库](https://github.com/nanhudev/stanceik)体验本地命令行与 Studio。
+
 ## 已发布的桌面工具
 
 | 项目 | 用来做什么 | 下载 |

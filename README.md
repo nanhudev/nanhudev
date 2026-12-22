@@ -16,6 +16,12 @@ Single-image 3D meshes often lose crisp markings like the numerals on a compass,
 
 The public static viewer showcases real museum items with an interactive 3D wipe comparison and back-view inspection. Run RefBake locally for your own images or GLB meshes.
 
+## [StanceIK](https://github.com/nanhudev/stanceik)
+
+[![StanceIK interactive demo](./assets/stance.webp)](https://nanhudev.github.io/stanceik/)
+
+StanceIK is an MIT-licensed contact-aware 3D motion solver that turns 33-point pose tracks or stationary-camera videos into foot-planted GLB and BVH animations. Explore the [interactive viewer](https://nanhudev.github.io/stanceik/) with our programmatically animated athlete or browse the [source repository](https://github.com/nanhudev/stanceik) to run the local CLI and studio.
+
 ## Shipped desktop tools
 
 | Project | What it does | Builds |
