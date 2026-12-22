@@ -2,28 +2,38 @@
 
 University of Macau · Building [BubbleLab](https://www.bubbleapp.cn)
 
-I make desktop tools, AI creative workflows, and agent utilities. AI is part of my development process; my focus is useful features, thoughtful interaction, and working products.
+I build creative tools and agent interfaces, from 3D detail recovery and Blender workflows to desktop controls for coding agents. I build software projects in deep collaboration with AI agents across design, code, and iteration.
 
 [中文](README.zh-CN.md) · [Website](https://www.bubbleapp.cn) · [All repositories](https://github.com/nanhudev?tab=repositories)
 
-## Selected projects
+## [RefBake](https://github.com/nanhudev/refbake)
 
-| Project | What it does | Try it |
+Single-image 3D meshes often lose crisp markings like the numerals on a compass, and naive reprojection spoils the unseen reverse. RefBake takes either a single object photo (via an optional TripoSR initial mesh) or your own static GLB plus a photo. Algorithmic camera alignment, bounded silhouette correction, and occlusion-aware detail transfer turn that pair into a textured GLB.
+
+[![RefBake interactive 3D wipe comparison](./assets/reveal.webp)](https://nanhudev.github.io/refbake/)
+
+**[Interactive 3D viewer](https://nanhudev.github.io/refbake/)** · **[Source code](https://github.com/nanhudev/refbake)**
+
+The public static viewer showcases real museum items with an interactive 3D wipe comparison and back-view inspection. Run RefBake locally for your own images or GLB meshes.
+
+## Shipped desktop tools
+
+| Project | What it does | Builds |
 | --- | --- | --- |
-| [DockBot](https://github.com/nanhudev/dockbot) | A fluid Windows Dock with a 17 KB offline intent model, workspaces, app control, and desktop care. | [Windows download](https://github.com/nanhudev/dockbot/releases) |
+| [DockBot](https://github.com/nanhudev/dockbot) | Fluid Windows Dock with a 17 KB offline intent model, workspaces, app control, and desktop care. | [Windows download](https://github.com/nanhudev/dockbot/releases) |
 | [Chat2Blend](https://github.com/nanhudev/chat2blend) | Create and refine Blender assets through a visible AI-assisted workflow. | [Desktop downloads](https://github.com/nanhudev/chat2blend/releases) |
-| [AI Teacher Coach](https://github.com/nanhudev/ai-teacher-coach) | Lesson planning, source-text review, and editable teaching slides. | [Desktop downloads](https://github.com/nanhudev/ai-teacher-coach/releases) |
-| [HTML Video Workflow](https://github.com/nanhudev/html-video-workflow) | Turn a topic into a narrated MP4 with subtitles, using local rendering and speech synthesis. | [Windows download](https://github.com/nanhudev/html-video-workflow/releases) |
 | [Agent2LLM](https://github.com/nanhudev/agent2llm) | Connect a persistent AI conversation to a coding agent and follow the resulting work. | [Desktop downloads](https://github.com/nanhudev/agent2llm/releases) |
+| [HTML Video Workflow](https://github.com/nanhudev/html-video-workflow) | Turn a topic into a narrated MP4 with subtitles, using local rendering and speech synthesis. | [Windows download](https://github.com/nanhudev/html-video-workflow/releases) |
+| [AI Teacher Coach](https://github.com/nanhudev/ai-teacher-coach) | Lesson planning, source-text review, and editable teaching slides. | [Desktop downloads](https://github.com/nanhudev/ai-teacher-coach/releases) |
 
-[![DockBot](https://raw.githubusercontent.com/nanhudev/dockbot/main/docs/media/overview.png)](https://github.com/nanhudev/dockbot)
+[![DockBot overview](https://raw.githubusercontent.com/nanhudev/dockbot/main/docs/media/overview.png)](https://github.com/nanhudev/dockbot)
 
 ## Experiments
 
 [Botie](https://github.com/nanhudev/botie) — voice-driven 3D creation ·
-[SEKAI](https://github.com/nanhudev/SEKAI) — first-person RPG prototype ·
 [AgentPet](https://github.com/nanhudev/AgentPet) — desktop companion for coding agents ·
-[Local Voice Companion](https://github.com/nanhudev/local-voice-companion) — local speech and conversation runtime
+[Local Voice Companion](https://github.com/nanhudev/local-voice-companion) — local speech and conversation runtime ·
+[SEKAI](https://github.com/nanhudev/SEKAI) — first-person RPG prototype
 
 ## Research
 
