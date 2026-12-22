@@ -22,7 +22,7 @@
 
 StanceIK 是一套开源解析式动作提取工具，支持从游戏实机录像、单机位视频或同步双机画面中重建角色三维动作，并可选配 MediaPipe 作为前置关键点提取模块。它可导出适用于 Godot 等引擎流程的驱动骨骼 GLB 与稀疏旋转关键帧，同时提供逐帧的脚部接地、滑步与时序检视能力。
 
-[在线画廊](https://nanhudev.github.io/stanceik/?lang=zh) · [v0.2.0 发布包](https://github.com/nanhudev/stanceik/releases/tag/v0.2.0)
+[在线画廊](https://nanhudev.github.io/stanceik/?lang=zh) · [StanceIK Godot 网页试玩场地](https://nanhudev.github.io/stanceik/play/?clip=06&actor=scout&lang=zh) · [v0.2.0 发布包](https://github.com/nanhudev/stanceik/releases/tag/v0.2.0)
 
 [Benjamin Jillich / Open 3D Engine](https://docs.o3de.org/blog/posts/blog-motionmatching/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [StanceIK](https://github.com/nanhudev/stanceik/blob/main/docs/gameplay.zh-CN.md)
 
